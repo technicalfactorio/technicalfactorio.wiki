@@ -2,9 +2,9 @@
 <html>
 <body>
 
-<h1>My First Heading</h1>
+<h1>This is a HTML Heading</h1>
 
-<p>My first paragraph.</p>
+<p>This is a HTML paragraph.</p>
 
 </body>
 </html>
