@@ -7,7 +7,7 @@ code block
 
 fenced code block
 
-```
+```lua
 /c game.print(
     game.player.force.item_production_statistics.get_flow_count{
         name="production-science-pack",
