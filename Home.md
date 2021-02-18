@@ -1,1 +1,1 @@
-Welcome to the Factorio UPS wiki. This is an open, crowdsourced, and curated knowledge-base for megabase builders.
+Welcome to the Factorio UPS wiki. This is an open, crowdsourced, and curated knowledge-base for megabase builders. The content will focus on intelligent design choices for the Factorio base mod that improve the speed to calculate game-simulation ticks per unit production.
