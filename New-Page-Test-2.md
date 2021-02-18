@@ -5,6 +5,12 @@ this shows examples of how to use the markdown
 code block
 `some code here`
 
+fenced code block
+
+```
+/c game.print(game.player.force.item_production_statistics .get_flow_count{name="production-science-pack", input=true, precision_index=defines.flow_precision_index.one_hour})
+```
+
 tables
 
 | First Header  | Second Header |
